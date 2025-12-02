@@ -16,6 +16,8 @@ app.use(bodyParser.json());
 app.use('/auth', AuthRouter)
 app.use('/products', ProductsRouter);
 
+
+//test
 app.get('/ping', (req, res) => {
     res.send("Hello world!")
 })
