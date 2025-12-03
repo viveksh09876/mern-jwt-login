@@ -12,6 +12,10 @@ router.get('/', isAuthenticated, (req, res) => {
             {
                 name: "tv",
                 price: "20000"
+            },
+            {
+                name: "laptop",
+                price: "50000"
             }
         ])
 })
